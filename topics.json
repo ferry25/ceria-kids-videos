@@ -3,12 +3,6 @@
   "note": "Satu topik per hari, berurutan. Setelah dipakai, pindahkan ke 'done' dengan tanggal dan link video.",
   "queue": [
     {
-      "slug": "terima-kasih",
-      "judul": "Kata Ajaib Apa Itu?",
-      "pesan": "Ucapkan tolong, maaf, dan terima kasih",
-      "tokoh": "bintang kata ajaib"
-    },
-    {
       "slug": "mandi",
       "judul": "Siapa Takut Mandi?",
       "pesan": "Mandi dua kali sehari",
@@ -114,6 +108,16 @@
       "jam_tayang": "2026-11-27 17:00 WIB (dijadwalkan)",
       "file": "videos/2026-11-27-buang-sampah.mp4",
       "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
+    },
+    {
+      "slug": "terima-kasih",
+      "tanggal": "2026-11-30",
+      "judul": "Lagu Kata Ajaib untuk Anak ✨ Tolong, Maaf, Terima Kasih | Kartun Sopan Santun | Lagu Anak Balita",
+      "link": "https://youtube.com/shorts/ju5dUzkbrZA",
+      "jam_tayang": "2026-12-01 17:00 WIB (dijadwalkan)",
+      "file": "videos/2026-11-28-terima-kasih.mp4",
+      "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)",
+      "catatan": "Video dirender & diunggah 28 Nov tapi tertinggal sebagai draf (tanpa deskripsi/jadwal). Run 30 Nov (mulai 18.17 WIB) melengkapi draf itu, tidak mengunggah ulang; slot 17.00 hari ini sudah lewat -> Selasa 1 Des 17.00 WIB"
     }
   ]
 }
