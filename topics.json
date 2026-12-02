@@ -3,12 +3,6 @@
   "note": "Satu topik per hari, berurutan. Setelah dipakai, pindahkan ke 'done' dengan tanggal dan link video.",
   "queue": [
     {
-      "slug": "mandi",
-      "judul": "Siapa Takut Mandi?",
-      "pesan": "Mandi dua kali sehari",
-      "tokoh": "gelembung sabun ceria"
-    },
-    {
       "slug": "antre",
       "judul": "Ayo Antre Satu-Satu!",
       "pesan": "Sabar menunggu giliran",
@@ -118,6 +112,17 @@
       "file": "videos/2026-11-28-terima-kasih.mp4",
       "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)",
       "catatan": "Video dirender & diunggah 28 Nov tapi tertinggal sebagai draf (tanpa deskripsi/jadwal). Run 30 Nov (mulai 18.17 WIB) melengkapi draf itu, tidak mengunggah ulang; slot 17.00 hari ini sudah lewat -> Selasa 1 Des 17.00 WIB"
+    },
+    {
+      "slug": "mandi",
+      "judul": "Lagu Mandi untuk Anak 🛁 Siapa Takut Mandi? | Kartun Mandi Busa | Lagu Anak Balita",
+      "pesan": "Mandi dua kali sehari",
+      "tokoh": "gelembung sabun ceria",
+      "tanggal": "2026-12-02",
+      "link": "https://youtube.com/shorts/TivuMrSkeAg",
+      "jam_tayang": "2026-12-02 17:00 WIB (dijadwalkan)",
+      "file": "videos/2026-12-02-mandi.mp4",
+      "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
     }
   ]
 }
