@@ -16,6 +16,8 @@ import { TrashShort } from "./buang-sampah/Video";
 import sampahSong from "./buang-sampah/song.json";
 import { MagicWordsShort } from "./terima-kasih/Video";
 import tkSong from "./terima-kasih/song.json";
+import { BathShort } from "./mandi/Video";
+import mandiSong from "./mandi/song.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -82,6 +84,14 @@ export const RemotionRoot: React.FC = () => {
         component={MagicWordsShort}
         durationInFrames={tkSong.durationInFrames}
         fps={tkSong.fps}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BathShort"
+        component={BathShort}
+        durationInFrames={mandiSong.durationInFrames}
+        fps={mandiSong.fps}
         width={1080}
         height={1920}
       />
