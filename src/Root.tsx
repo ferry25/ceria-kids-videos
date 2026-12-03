@@ -18,6 +18,8 @@ import { MagicWordsShort } from "./terima-kasih/Video";
 import tkSong from "./terima-kasih/song.json";
 import { BathShort } from "./mandi/Video";
 import mandiSong from "./mandi/song.json";
+import { QueueShort } from "./antre/Video";
+import antreSong from "./antre/song.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -92,6 +94,14 @@ export const RemotionRoot: React.FC = () => {
         component={BathShort}
         durationInFrames={mandiSong.durationInFrames}
         fps={mandiSong.fps}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="QueueShort"
+        component={QueueShort}
+        durationInFrames={antreSong.durationInFrames}
+        fps={antreSong.fps}
         width={1080}
         height={1920}
       />
