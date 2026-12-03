@@ -3,12 +3,6 @@
   "note": "Satu topik per hari, berurutan. Setelah dipakai, pindahkan ke 'done' dengan tanggal dan link video.",
   "queue": [
     {
-      "slug": "antre",
-      "judul": "Ayo Antre Satu-Satu!",
-      "pesan": "Sabar menunggu giliran",
-      "tokoh": "bebek-bebek berbaris"
-    },
-    {
       "slug": "menyeberang",
       "judul": "Lampu Merah Bilang Apa?",
       "pesan": "Menyeberang di zebra cross bersama orang dewasa",
@@ -122,6 +116,17 @@
       "link": "https://youtube.com/shorts/TivuMrSkeAg",
       "jam_tayang": "2026-12-02 17:00 WIB (dijadwalkan)",
       "file": "videos/2026-12-02-mandi.mp4",
+      "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
+    },
+    {
+      "slug": "antre",
+      "judul": "Lagu Antri untuk Anak 🦆 Bebek Kecil Kok Menangis? | Kartun Belajar Antri | Lagu Anak Balita",
+      "pesan": "Sabar menunggu giliran",
+      "tokoh": "bebek-bebek berbaris",
+      "tanggal": "2026-12-03",
+      "link": "https://youtube.com/shorts/qZaI-8LXSis",
+      "jam_tayang": "2026-12-03 17:00 WIB (dijadwalkan)",
+      "file": "videos/2026-12-03-antre.mp4",
       "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
     }
   ]
