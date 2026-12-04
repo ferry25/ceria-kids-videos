@@ -20,6 +20,8 @@ import { BathShort } from "./mandi/Video";
 import mandiSong from "./mandi/song.json";
 import { QueueShort } from "./antre/Video";
 import antreSong from "./antre/song.json";
+import { CrossingShort } from "./menyeberang/Video";
+import menyeberangSong from "./menyeberang/song.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -102,6 +104,14 @@ export const RemotionRoot: React.FC = () => {
         component={QueueShort}
         durationInFrames={antreSong.durationInFrames}
         fps={antreSong.fps}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="CrossingShort"
+        component={CrossingShort}
+        durationInFrames={menyeberangSong.durationInFrames}
+        fps={menyeberangSong.fps}
         width={1080}
         height={1920}
       />
