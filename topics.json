@@ -3,12 +3,6 @@
   "note": "Satu topik per hari, berurutan. Setelah dipakai, pindahkan ke 'done' dengan tanggal dan link video.",
   "queue": [
     {
-      "slug": "menyeberang",
-      "judul": "Lampu Merah Bilang Apa?",
-      "pesan": "Menyeberang di zebra cross bersama orang dewasa",
-      "tokoh": "lampu lalu lintas"
-    },
-    {
       "slug": "berbagi",
       "judul": "Kue Cuma Satu, Gimana Dong?",
       "pesan": "Berbagi dengan teman",
@@ -127,6 +121,17 @@
       "link": "https://youtube.com/shorts/qZaI-8LXSis",
       "jam_tayang": "2026-12-03 17:00 WIB (dijadwalkan)",
       "file": "videos/2026-12-03-antre.mp4",
+      "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
+    },
+    {
+      "slug": "menyeberang",
+      "judul": "Lagu Menyeberang Jalan untuk Anak 🚦 Lampu Merah Bilang Apa? | Lagu Lampu Lalu Lintas | Lagu Anak",
+      "pesan": "Menyeberang di zebra cross bersama orang dewasa",
+      "tokoh": "lampu lalu lintas",
+      "tanggal": "2026-12-04",
+      "link": "https://youtube.com/shorts/5iCXZwQD8FM",
+      "jam_tayang": "2026-12-04 17:00 WIB (dijadwalkan)",
+      "file": "videos/2026-12-04-menyeberang.mp4",
       "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
     }
   ]
