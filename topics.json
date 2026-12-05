@@ -3,12 +3,6 @@
   "note": "Satu topik per hari, berurutan. Setelah dipakai, pindahkan ke 'done' dengan tanggal dan link video.",
   "queue": [
     {
-      "slug": "berbagi",
-      "judul": "Kue Cuma Satu, Gimana Dong?",
-      "pesan": "Berbagi dengan teman",
-      "tokoh": "kue dan dua sahabat"
-    },
-    {
       "slug": "hemat-air",
       "judul": "Keran Bocor Menangis!",
       "pesan": "Matikan keran setelah dipakai",
@@ -132,6 +126,17 @@
       "link": "https://youtube.com/shorts/5iCXZwQD8FM",
       "jam_tayang": "2026-12-04 17:00 WIB (dijadwalkan)",
       "file": "videos/2026-12-04-menyeberang.mp4",
+      "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
+    },
+    {
+      "slug": "berbagi",
+      "judul": "Lagu Berbagi untuk Anak 🍰 Kue Cuma Satu, Gimana Dong? | Kartun Berbagi Makanan | Lagu Anak Balita",
+      "pesan": "Berbagi dengan teman",
+      "tokoh": "kue dan dua sahabat",
+      "tanggal": "2026-12-05",
+      "link": "https://youtube.com/shorts/YobZdy7HrUE",
+      "jam_tayang": "2026-12-06 09:00 WIB (dijadwalkan)",
+      "file": "videos/2026-12-05-berbagi.mp4",
       "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
     }
   ]
