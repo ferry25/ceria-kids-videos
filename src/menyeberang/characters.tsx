@@ -3,7 +3,7 @@ import React from "react";
 const INK = "#2d1b69";
 
 /** Small cartoon face centred at (0,0), fits in r≈60. mood: -1 sad … 1 happy. */
-const Face: React.FC<{ frame: number; mood: number; blink?: boolean; crying?: boolean; shock?: boolean }> = ({
+export const Face: React.FC<{ frame: number; mood: number; blink?: boolean; crying?: boolean; shock?: boolean }> = ({
   frame,
   mood,
   blink = false,
