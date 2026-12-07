@@ -3,12 +3,6 @@
   "note": "Satu topik per hari, berurutan. Setelah dipakai, pindahkan ke 'done' dengan tanggal dan link video.",
   "queue": [
     {
-      "slug": "hemat-air",
-      "judul": "Keran Bocor Menangis!",
-      "pesan": "Matikan keran setelah dipakai",
-      "tokoh": "keran air sedih"
-    },
-    {
       "slug": "sarapan",
       "judul": "Perut Keroncongan di Sekolah!",
       "pesan": "Sarapan sebelum sekolah",
@@ -137,6 +131,17 @@
       "link": "https://youtube.com/shorts/YobZdy7HrUE",
       "jam_tayang": "2026-12-06 09:00 WIB (dijadwalkan)",
       "file": "videos/2026-12-05-berbagi.mp4",
+      "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
+    },
+    {
+      "slug": "hemat-air",
+      "judul": "Lagu Hemat Air untuk Anak 💧 Kok Keran Menangis? | Kartun Hemat Air | Lagu Anak Balita",
+      "pesan": "Matikan keran setelah dipakai",
+      "tokoh": "keran air sedih",
+      "tanggal": "2026-12-07",
+      "link": "https://youtube.com/shorts/_gnCodxwvNk",
+      "jam_tayang": "2026-12-07 17:00 WIB (dijadwalkan)",
+      "file": "videos/2026-12-07-hemat-air.mp4",
       "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
     }
   ]
