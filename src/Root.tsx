@@ -24,6 +24,8 @@ import { CrossingShort } from "./menyeberang/Video";
 import menyeberangSong from "./menyeberang/song.json";
 import { ShareShort } from "./berbagi/Video";
 import berbagiSong from "./berbagi/song.json";
+import { SaveWaterShort } from "./hemat-air/Video";
+import hematAirSong from "./hemat-air/song.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -122,6 +124,14 @@ export const RemotionRoot: React.FC = () => {
         component={ShareShort}
         durationInFrames={berbagiSong.durationInFrames}
         fps={berbagiSong.fps}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SaveWaterShort"
+        component={SaveWaterShort}
+        durationInFrames={hematAirSong.durationInFrames}
+        fps={hematAirSong.fps}
         width={1080}
         height={1920}
       />
