@@ -3,12 +3,6 @@
   "note": "Satu topik per hari, berurutan. Setelah dipakai, pindahkan ke 'done' dengan tanggal dan link video.",
   "queue": [
     {
-      "slug": "sarapan",
-      "judul": "Perut Keroncongan di Sekolah!",
-      "pesan": "Sarapan sebelum sekolah",
-      "tokoh": "perut lucu dan nasi"
-    },
-    {
       "slug": "pakai-sepatu",
       "judul": "Sepatu Kiri Kok di Kanan?",
       "pesan": "Belajar memakai sepatu sendiri",
@@ -142,6 +136,15 @@
       "link": "https://youtube.com/shorts/_gnCodxwvNk",
       "jam_tayang": "2026-12-07 17:00 WIB (dijadwalkan)",
       "file": "videos/2026-12-07-hemat-air.mp4",
+      "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
+    },
+    {
+      "slug": "sarapan",
+      "tanggal": "2026-12-08",
+      "judul": "Lagu Sarapan Pagi untuk Anak 🍚 Perut Keroncongan di Sekolah! | Kartun Sarapan | Lagu Anak Balita",
+      "link": "https://youtube.com/shorts/-4yTVPKPfXk",
+      "jam_tayang": "2026-12-08 17:00 WIB (dijadwalkan)",
+      "file": "videos/2026-12-08-sarapan.mp4",
       "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
     }
   ]
