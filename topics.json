@@ -1,14 +1,7 @@
 {
   "channel": "Ceria Kids Story",
   "note": "Satu topik per hari, berurutan. Setelah dipakai, pindahkan ke 'done' dengan tanggal dan link video.",
-  "queue": [
-    {
-      "slug": "pakai-sepatu",
-      "judul": "Sepatu Kiri Kok di Kanan?",
-      "pesan": "Belajar memakai sepatu sendiri",
-      "tokoh": "sepasang sepatu"
-    }
-  ],
+  "queue": [],
   "done": [
     {
       "slug": "sikat-gigi",
@@ -145,6 +138,17 @@
       "link": "https://youtube.com/shorts/-4yTVPKPfXk",
       "jam_tayang": "2026-12-08 17:00 WIB (dijadwalkan)",
       "file": "videos/2026-12-08-sarapan.mp4",
+      "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
+    },
+    {
+      "slug": "pakai-sepatu",
+      "judul": "Lagu Memakai Sepatu untuk Anak 👟 Sepatu Kiri Kok di Kanan? | Kartun Sepatu | Lagu Anak Balita",
+      "pesan": "Belajar memakai sepatu sendiri",
+      "tokoh": "sepasang sepatu",
+      "tanggal": "2026-12-09",
+      "link": "https://youtube.com/shorts/SBxx8Au7eos",
+      "jam_tayang": "2026-12-09 17:00 WIB (dijadwalkan)",
+      "file": "videos/2026-12-09-pakai-sepatu.mp4",
       "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
     }
   ]
