@@ -3,11 +3,6 @@
   "note": "Satu topik per hari, berurutan. Setelah dipakai, pindahkan ke 'done' dengan tanggal dan link video.",
   "queue": [
     {
-      "slug": "tutup-bersin",
-      "pesan": "Tutup mulut pakai siku atau tisu saat bersin/batuk",
-      "tokoh": "kotak tisu"
-    },
-    {
       "slug": "minta-maaf",
       "pesan": "Berani bilang maaf saat berbuat salah",
       "tokoh": "menara balok yang roboh"
@@ -185,6 +180,17 @@
       "link": "https://youtube.com/shorts/SBxx8Au7eos",
       "jam_tayang": "2026-12-09 17:00 WIB (dijadwalkan)",
       "file": "videos/2026-12-09-pakai-sepatu.mp4",
+      "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
+    },
+    {
+      "slug": "tutup-bersin",
+      "pesan": "Tutup mulut pakai siku atau tisu saat bersin/batuk",
+      "tokoh": "kotak tisu",
+      "judul": "Lagu Bersin untuk Anak 🤧 Hacih! Kuman Beterbangan! | Tutup Mulut Saat Bersin | Lagu Anak Balita",
+      "tanggal": "2026-12-10",
+      "link": "https://youtube.com/shorts/bi3czwQ5bhY",
+      "jam_tayang": "2026-12-10 17:00 WIB (dijadwalkan)",
+      "file": "videos/2026-12-10-tutup-bersin.mp4",
       "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
     }
   ]
