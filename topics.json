@@ -1,7 +1,43 @@
 {
   "channel": "Ceria Kids Story",
   "note": "Satu topik per hari, berurutan. Setelah dipakai, pindahkan ke 'done' dengan tanggal dan link video.",
-  "queue": [],
+  "queue": [
+    {
+      "slug": "tutup-bersin",
+      "pesan": "Tutup mulut pakai siku atau tisu saat bersin/batuk",
+      "tokoh": "kotak tisu"
+    },
+    {
+      "slug": "minta-maaf",
+      "pesan": "Berani bilang maaf saat berbuat salah",
+      "tokoh": "menara balok yang roboh"
+    },
+    {
+      "slug": "potong-kuku",
+      "pesan": "Kuku pendek dan bersih",
+      "tokoh": "jari-jari kecil"
+    },
+    {
+      "slug": "bilang-tolong",
+      "pesan": "Bilang 'tolong' saat meminta sesuatu",
+      "tokoh": "krayon warna-warni"
+    },
+    {
+      "slug": "jarak-layar",
+      "pesan": "Menonton tidak terlalu dekat dengan layar",
+      "tokoh": "televisi kecil"
+    },
+    {
+      "slug": "makan-buah",
+      "pesan": "Makan buah setiap hari",
+      "tokoh": "keranjang buah"
+    },
+    {
+      "slug": "beri-salam",
+      "pesan": "Memberi salam saat bertemu dan berpamitan",
+      "tokoh": "pintu rumah"
+    }
+  ],
   "done": [
     {
       "slug": "sikat-gigi",
