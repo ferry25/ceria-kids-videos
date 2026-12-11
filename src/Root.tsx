@@ -32,6 +32,8 @@ import { ShoeShort } from "./pakai-sepatu/Video";
 import sepatuSong from "./pakai-sepatu/song.json";
 import { SneezeShort } from "./tutup-bersin/Video";
 import bersinSong from "./tutup-bersin/song.json";
+import { SorryShort } from "./minta-maaf/Video";
+import maafSong from "./minta-maaf/song.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -162,6 +164,14 @@ export const RemotionRoot: React.FC = () => {
         component={SneezeShort}
         durationInFrames={bersinSong.durationInFrames}
         fps={bersinSong.fps}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SorryShort"
+        component={SorryShort}
+        durationInFrames={maafSong.durationInFrames}
+        fps={maafSong.fps}
         width={1080}
         height={1920}
       />
