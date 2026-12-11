@@ -3,11 +3,6 @@
   "note": "Satu topik per hari, berurutan. Setelah dipakai, pindahkan ke 'done' dengan tanggal dan link video.",
   "queue": [
     {
-      "slug": "minta-maaf",
-      "pesan": "Berani bilang maaf saat berbuat salah",
-      "tokoh": "menara balok yang roboh"
-    },
-    {
       "slug": "potong-kuku",
       "pesan": "Kuku pendek dan bersih",
       "tokoh": "jari-jari kecil"
@@ -192,6 +187,18 @@
       "jam_tayang": "2026-12-10 17:00 WIB (dijadwalkan)",
       "file": "videos/2026-12-10-tutup-bersin.mp4",
       "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
+    },
+    {
+      "slug": "minta-maaf",
+      "pesan": "Berani bilang maaf saat berbuat salah",
+      "tokoh": "menara balok yang roboh",
+      "judul": "Lagu Minta Maaf untuk Anak 🧱 Ups, Menara Balok Roboh! | Kartun Minta Maaf | Lagu Anak Balita",
+      "tanggal": "2026-12-11",
+      "link": "https://youtube.com/shorts/F33W3ObmXe8",
+      "jam_tayang": "2026-12-12 09:00 WIB (dijadwalkan)",
+      "file": "videos/2026-12-11-minta-maaf.mp4",
+      "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)",
+      "catatan": "Run Jumat 11 Des mulai 18.39 WIB, slot 17.00 hari ini sudah lewat -> slot akhir pekan Sabtu 12 Des 09.00 WIB"
     }
   ]
 }
