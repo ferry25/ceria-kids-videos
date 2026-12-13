@@ -3,11 +3,6 @@
   "note": "Satu topik per hari, berurutan. Setelah dipakai, pindahkan ke 'done' dengan tanggal dan link video.",
   "queue": [
     {
-      "slug": "potong-kuku",
-      "pesan": "Kuku pendek dan bersih",
-      "tokoh": "jari-jari kecil"
-    },
-    {
       "slug": "bilang-tolong",
       "pesan": "Bilang 'tolong' saat meminta sesuatu",
       "tokoh": "krayon warna-warni"
@@ -199,6 +194,18 @@
       "file": "videos/2026-12-11-minta-maaf.mp4",
       "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)",
       "catatan": "Run Jumat 11 Des mulai 18.39 WIB, slot 17.00 hari ini sudah lewat -> slot akhir pekan Sabtu 12 Des 09.00 WIB"
+    },
+    {
+      "slug": "potong-kuku",
+      "pesan": "Kuku pendek dan bersih",
+      "tokoh": "jari-jari kecil",
+      "tanggal": "2026-12-13",
+      "judul": "Lagu Potong Kuku untuk Anak ✂️ Ada Kuman di Kuku Panjang! | Kartun Potong Kuku | Lagu Anak Balita",
+      "link": "https://youtube.com/shorts/OqNPEnoirEE",
+      "jam_tayang": "2026-12-14 17:00 WIB (dijadwalkan)",
+      "file": "videos/2026-12-13-potong-kuku.mp4",
+      "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)",
+      "catatan": "Run Minggu 13 Des mulai 13.25 WIB, slot Minggu 09.00 sudah lewat -> slot berikutnya Senin 14 Des 17.00 WIB"
     }
   ]
 }
