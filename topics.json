@@ -3,11 +3,6 @@
   "note": "Satu topik per hari, berurutan. Setelah dipakai, pindahkan ke 'done' dengan tanggal dan link video.",
   "queue": [
     {
-      "slug": "bilang-tolong",
-      "pesan": "Bilang 'tolong' saat meminta sesuatu",
-      "tokoh": "krayon warna-warni"
-    },
-    {
       "slug": "jarak-layar",
       "pesan": "Menonton tidak terlalu dekat dengan layar",
       "tokoh": "televisi kecil"
@@ -206,6 +201,17 @@
       "file": "videos/2026-12-13-potong-kuku.mp4",
       "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)",
       "catatan": "Run Minggu 13 Des mulai 13.25 WIB, slot Minggu 09.00 sudah lewat -> slot berikutnya Senin 14 Des 17.00 WIB"
+    },
+    {
+      "slug": "bilang-tolong",
+      "pesan": "Bilang 'tolong' saat meminta sesuatu",
+      "tokoh": "krayon warna-warni",
+      "tanggal": "2026-12-15",
+      "judul": "Lagu Bilang Tolong untuk Anak 🖍️ Krayon Kok Cemberut? | Lagu Kata Ajaib | Kartun Sopan Santun",
+      "link": "https://youtube.com/shorts/w-t9xIgM1aI",
+      "jam_tayang": "2026-12-15 17:00 WIB (dijadwalkan)",
+      "file": "videos/2026-12-15-bilang-tolong.mp4",
+      "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
     }
   ]
 }
