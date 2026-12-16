@@ -3,11 +3,6 @@
   "note": "Satu topik per hari, berurutan. Setelah dipakai, pindahkan ke 'done' dengan tanggal dan link video.",
   "queue": [
     {
-      "slug": "jarak-layar",
-      "pesan": "Menonton tidak terlalu dekat dengan layar",
-      "tokoh": "televisi kecil"
-    },
-    {
       "slug": "makan-buah",
       "pesan": "Makan buah setiap hari",
       "tokoh": "keranjang buah"
@@ -211,6 +206,17 @@
       "link": "https://youtube.com/shorts/w-t9xIgM1aI",
       "jam_tayang": "2026-12-15 17:00 WIB (dijadwalkan)",
       "file": "videos/2026-12-15-bilang-tolong.mp4",
+      "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
+    },
+    {
+      "slug": "jarak-layar",
+      "pesan": "Menonton tidak terlalu dekat dengan layar",
+      "tokoh": "televisi kecil",
+      "tanggal": "2026-12-16",
+      "judul": "Lagu Nonton TV untuk Anak 📺 Jangan Terlalu Dekat Layar! | Kartun Jaga Mata | Lagu Anak Balita",
+      "link": "https://youtube.com/shorts/2W84eN2GNt4",
+      "jam_tayang": "2026-12-16 17:00 WIB (dijadwalkan)",
+      "file": "videos/2026-12-16-jarak-layar.mp4",
       "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
     }
   ]
