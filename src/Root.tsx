@@ -38,6 +38,8 @@ import { NailShort } from "./potong-kuku/Video";
 import { PleaseShort } from "./bilang-tolong/Video";
 import tolongSong from "./bilang-tolong/song.json";
 import kukuSong from "./potong-kuku/song.json";
+import { ScreenDistanceShort } from "./jarak-layar/Video";
+import layarSong from "./jarak-layar/song.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -192,6 +194,14 @@ export const RemotionRoot: React.FC = () => {
         component={PleaseShort}
         durationInFrames={tolongSong.durationInFrames}
         fps={tolongSong.fps}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ScreenDistanceShort"
+        component={ScreenDistanceShort}
+        durationInFrames={layarSong.durationInFrames}
+        fps={layarSong.fps}
         width={1080}
         height={1920}
       />
