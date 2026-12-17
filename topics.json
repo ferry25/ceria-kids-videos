@@ -3,11 +3,6 @@
   "note": "Satu topik per hari, berurutan. Setelah dipakai, pindahkan ke 'done' dengan tanggal dan link video.",
   "queue": [
     {
-      "slug": "makan-buah",
-      "pesan": "Makan buah setiap hari",
-      "tokoh": "keranjang buah"
-    },
-    {
       "slug": "beri-salam",
       "pesan": "Memberi salam saat bertemu dan berpamitan",
       "tokoh": "pintu rumah"
@@ -218,6 +213,18 @@
       "jam_tayang": "2026-12-16 17:00 WIB (dijadwalkan)",
       "file": "videos/2026-12-16-jarak-layar.mp4",
       "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)"
+    },
+    {
+      "slug": "makan-buah",
+      "pesan": "Makan buah setiap hari",
+      "tokoh": "keranjang buah",
+      "tanggal": "2026-12-17",
+      "judul": "Lagu Makan Buah untuk Anak 🍎 Keranjang Buah Kok Menangis? | Kartun Buah Lucu | Lagu Anak Balita",
+      "link": "https://youtube.com/shorts/3Rw5OyFoatI",
+      "jam_tayang": "2026-12-17 17:00 WIB (dijadwalkan)",
+      "file": "videos/2026-12-17-makan-buah.mp4",
+      "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)",
+      "catatan": "Dijadwalkan sekitar 16.48 WIB untuk slot 17.00 hari yang sama"
     }
   ]
 }
