@@ -1,0 +1,17 @@
+{
+  "fps": 30,
+  "songStart": 0.5,
+  "eighth": 0.25,
+  "lineSec": 3,
+  "rhythm": [2, 1, 1, 2, 1, 1, 2, 2],
+  "durationInFrames": 420,
+  "scenes": [0, 105, 195, 285],
+  "lines": [
+    { "syll": ["Ke", "ran", "jang ", "bu", "ah ", "me", "na", "ngis"], "notes": [67, 67, 64, 67, 69, 67, 64, 60] },
+    { "syll": ["Bu", "ah", "nya ", "ti", "dak ", "di", "ma", "kan"], "notes": [62, 64, 65, 67, 69, 67, 65, 64] },
+    { "syll": ["A", "yo ", "ma", "kan ", "pi", "sang, ", "a", "pel"], "notes": [72, 72, 71, 69, 67, 69, 71, 72] },
+    { "syll": ["Ma", "kan ", "bu", "ah, ", "ba", "dan ", "se", "hat!"], "notes": [74, 72, 69, 67, 65, 64, 62, 60] }
+  ],
+  "chords": [[48, 0], [45, 1], [43, 0], [41, 0], [45, 1], [43, 0], [50, 1], [48, 0]],
+  "popFrames": [240, 255, 270]
+}

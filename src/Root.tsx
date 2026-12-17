@@ -40,6 +40,8 @@ import tolongSong from "./bilang-tolong/song.json";
 import kukuSong from "./potong-kuku/song.json";
 import { ScreenDistanceShort } from "./jarak-layar/Video";
 import layarSong from "./jarak-layar/song.json";
+import { FruitShort } from "./makan-buah/Video";
+import buahSong from "./makan-buah/song.json";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -202,6 +204,14 @@ export const RemotionRoot: React.FC = () => {
         component={ScreenDistanceShort}
         durationInFrames={layarSong.durationInFrames}
         fps={layarSong.fps}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="FruitShort"
+        component={FruitShort}
+        durationInFrames={buahSong.durationInFrames}
+        fps={buahSong.fps}
         width={1080}
         height={1920}
       />
