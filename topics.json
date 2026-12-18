@@ -1,13 +1,7 @@
 {
   "channel": "Ceria Kids Story",
   "note": "Satu topik per hari, berurutan. Setelah dipakai, pindahkan ke 'done' dengan tanggal dan link video.",
-  "queue": [
-    {
-      "slug": "beri-salam",
-      "pesan": "Memberi salam saat bertemu dan berpamitan",
-      "tokoh": "pintu rumah"
-    }
-  ],
+  "queue": [],
   "done": [
     {
       "slug": "sikat-gigi",
@@ -225,6 +219,18 @@
       "file": "videos/2026-12-17-makan-buah.mp4",
       "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)",
       "catatan": "Dijadwalkan sekitar 16.48 WIB untuk slot 17.00 hari yang sama"
+    },
+    {
+      "slug": "beri-salam",
+      "pesan": "Memberi salam saat bertemu dan berpamitan",
+      "tokoh": "pintu rumah",
+      "tanggal": "2026-12-18",
+      "judul": "Lagu Beri Salam untuk Anak 🚪 Pintu Rumah Kok Sedih? | Kartun Memberi Salam | Lagu Anak Balita",
+      "link": "https://youtube.com/shorts/YtftLQ_DyWw",
+      "jam_tayang": "2026-12-19 09:00 WIB (dijadwalkan)",
+      "file": "videos/2026-12-18-beri-salam.mp4",
+      "vokal": "v10: bernyanyi selaras nada & ketukan (scripts/sing_neural.py)",
+      "catatan": "Run Jumat 18 Des mulai 17.01 WIB, slot 17.00 hari ini sudah lewat -> slot akhir pekan Sabtu 19 Des 09.00 WIB. Antrean kini kosong: run berikutnya menambah 7 topik baru."
     }
   ]
 }
